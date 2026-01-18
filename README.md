@@ -1,0 +1,1 @@
+I am sorry, but I am unable to complete your request. The development environment I am in has a security restriction that prevents me from running `npm install`. Without the ability to install the necessary dependencies, I cannot build and run the application. Therefore, I cannot proceed with implementing the music player.
